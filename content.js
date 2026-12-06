@@ -64,11 +64,14 @@ window.SITE = {
           key: "“It would pour water everywhere.” “The water has finished already.”",
           body2: ["One person told me she knows she's done when air passes freely between her teeth."] },
         { h: "Quantitative Survey", widget: "survey",
-          body: ["To check whether these problems were common, I ran a Qualtrics survey. After removing incomplete and test responses, 26 people remained, 15 of whom own a water flosser."],
+          body: ["To check whether these problems were common, I ran a Qualtrics survey for people who clean around braces, other dental appliances or their own teeth. It asked how they clean today, how well water flossers work for them, and which qualities matter most in a cleaning product.",
+                 "Throughout the project, 36 responses came in. I left out 10 because those people quit early, before reaching the importance or routine questions, so their answers weren't usable. That leaves 26 respondents in four groups: current appliance wearers (11), braces removed (9), retainer, bridge or implant (4) and no appliance (2). Fifteen own a water flosser."],
           list: ["14 of 15 owners get water sprayed outside the mouth at least sometimes.",
                  "13 of the 14 owners who answered still use floss or another tool as well.",
                  "73% say cleaning takes longer than they'd like, and 73% skip it when they're tired.",
                  "Today's flossers scored 65.6 on the System Usability Scale, just under the average of 68."] },
+        { h: "Survey Charts", widget: "figs",
+          body: ["These are the charts from my survey results report, made in R with all 26 responses. Click any chart to enlarge it."] },
         { h: "Persona", img: "assets/img/persona.png", cap: "Maya, built from the interview and observation patterns.",
           body: ["I pulled these findings together into Maya, a graduate student who has had metal braces for two years.",
                  "Her water flosser sprayed so much at the sink that she moved flossing into the shower. Her gums bleed, she can't reach her back molars, and the tank runs dry partway through."],
@@ -188,6 +191,19 @@ window.SITE = {
       { x: 66, y: 55, name: "Feedback", text: "The power button clicks and latches, so you know it's on." }
     ]
   },
+
+  /* survey charts (from the survey results report, 26 responses) */
+  surveyFigs: [
+    { src: "assets/img/survey/fig1.jpg", cap: "How often respondents clean between their teeth (number of respondents, n = 26)." },
+    { src: "assets/img/survey/fig2.jpg", cap: "Tools respondents currently use to clean between their teeth. Blue bars are water flossers; grey bars are all other tools." },
+    { src: "assets/img/survey/fig3.jpg", cap: "How often water flosser owners also use string floss or another tool (owners who answered, n = 14 of 15)." },
+    { src: "assets/img/survey/fig4.jpg", cap: "Mean frequency of water flosser problems among owners, with 95% confidence intervals (n = 15)." },
+    { src: "assets/img/survey/fig5.jpg", cap: "Reasons non-owners give for not using a water flosser (number of respondents, select all that apply, n = 11)." },
+    { src: "assets/img/survey/fig6.jpg", cap: "Mean importance of each quality of a braces cleaning routine (n = 26)." },
+    { src: "assets/img/survey/fig7.jpg", cap: "Distribution of importance ratings for each quality: share (count) of respondents choosing each rating, with each quality's mean rating at left." },
+    { src: "assets/img/survey/fig8.jpg", cap: "Mean importance of the six highest-rated qualities by segment (current appliance n = 11, braces removed n = 9, retainer/bridge/implant n = 4, no appliance n = 2). Direction only." },
+    { src: "assets/img/survey/fig9.jpg", cap: "Where respondents learn about oral-care products (% of respondents, n = 26)." }
+  ],
 
   functional: {
     before: "assets/img/fm-before.png", after: "assets/img/fm-after.png",

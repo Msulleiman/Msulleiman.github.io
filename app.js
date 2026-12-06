@@ -6,7 +6,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const narrow = () => innerWidth < 640;
-  const WIDE = ["hoq", "fm", "pugh"];
+  const WIDE = ["hoq", "fm", "pugh", "figs"];
 
   /* ---------- header + footer ---------- */
   const pe = S.person;
@@ -144,6 +144,11 @@
     };
     W("fm").addEventListener("click", (e) => { const b = e.target.closest("[data-fm]"); if (b) set(b.dataset.fm); });
     set("before");
+  }
+
+  /* ---------- widget: survey report charts ---------- */
+  if (W("figs")) {
+    W("figs").innerHTML = `<div class="figs">${(S.surveyFigs || []).map((f, i) => `<figure><button type="button" data-zoom data-src="${esc(f.src)}" data-group="survey-figs" data-cap="Figure ${i + 1}: ${esc(f.cap)}" aria-label="Enlarge figure ${i + 1}"><img src="${esc(f.src)}" alt="${esc(f.cap)}" loading="lazy"></button><figcaption><b>Figure ${i + 1}.</b> ${esc(f.cap)}</figcaption></figure>`).join("")}</div>`;
   }
 
   /* ---------- widget: 6-3-5 sheets ---------- */

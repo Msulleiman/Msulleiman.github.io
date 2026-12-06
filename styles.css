@@ -153,6 +153,15 @@ table.hoq{border-collapse:collapse;font-size:12px;line-height:1.3;min-width:100%
 .fm img{width:100%;background:var(--white);cursor:zoom-in}
 .fm .acts{font-size:15px;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 20px}
 
+/* survey report charts */
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.figs figure{margin:0;min-width:0}
+.figs button{display:block;width:100%;padding:10px;border:1px solid var(--line,#E2E8EC);border-radius:14px;background:var(--white);cursor:zoom-in;aspect-ratio:16/10}
+.figs img{width:100%;height:100%;object-fit:contain}
+.figs figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:8px}
+@media (max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.figs{grid-template-columns:minmax(0,1fr)}}
+
 /* 6-3-5 sheets */
 .sheets{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
 .sheets button{padding:0;border:0;background:var(--white);aspect-ratio:3/4;cursor:zoom-in;overflow:hidden}
