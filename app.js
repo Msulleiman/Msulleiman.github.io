@@ -39,7 +39,8 @@
     const inner = list.length > 1
       ? `<div class="grid-pics n${list.length}">${list.map((s, i) => pic(s, caps, b.h)).join("")}</div>`
       : pic(list[0], caps);
-    return inner + (b.cap ? `<p class="cap">${esc(b.cap)}</p>` : "");
+    const credits = b.credits ? `<p class="credit">Image sources: ${b.credits.map((c) => c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.text)}</a>` : esc(c.text)).join("; ")}.</p>` : "";
+    return inner + (b.cap ? `<p class="cap">${esc(b.cap)}</p>` : "") + credits;
   }
   function block(b) {
     if (b.text) return `<div class="block text"><div class="words">${words(b)}</div></div>`;
