@@ -56,10 +56,10 @@ window.SITE = {
                  "The primary market is orthodontic patients: teens aged 11–19, whose parents usually buy the product, and adults aged 25–40. Retainer and implant wearers share the same problems, so they became the secondary market."],
           key: "Water flossing already works for braces. A 2024 meta-analysis found water jets reduce plaque and gum bleeding at least as well as string floss. What hasn't changed is the tip.",
           link: { text: "AlMoharib et al., Int. J. Dental Hygiene, 2024", url: "https://doi.org/10.1111/idh.12741" } },
-        { h: "What People Use Today", imgs: ["assets/img/ex-threader.jpg", "assets/img/ex-orthopick.jpg", "assets/img/ex-flosspick.jpg", "assets/img/ex-waterpik.jpg"],
-          cap: "Floss threader, orthodontic floss pick (Platypus Ortho Flosser), floss pick and the Waterpik Cordless WF-20 I took apart.",
+        { h: "What People Use Today", imgs: ["assets/img/ex-threader.jpg?v=2", "assets/img/ex-orthopick.jpg", "assets/img/ex-flosspick.jpg", "assets/img/ex-waterpik.jpg"],
+          cap: "Flossing under the wire, orthodontic floss pick (Platypus Ortho Flosser), floss pick and the Waterpik Cordless WF-20 I took apart.",
           credits: [
-            { text: "Floss threader illustration: web image, source not recorded", url: "" },
+            { text: "Flossing with braces (Tulsa Precision Dental, \"How to Floss Your Teeth with Braces\")", url: "https://tulsaprecisiondental.com/how-to-floss-your-teeth-with-braces/" },
             { text: "Platypus Ortho Flosser (Henry Schein product page)", url: "https://www.henryschein.com/us-en/dental/p/preventive/floss/platypus-ortho-flosser/7310158" },
             { text: "Floss pick: web image, source not recorded", url: "" },
             { text: "Waterpik Cordless Pulse WF-20 (Waterpik product page)", url: "https://waterpik.com/products/dental-water-flosser/WF-20CD010" }
