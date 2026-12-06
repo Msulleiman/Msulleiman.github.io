@@ -217,7 +217,7 @@ window.SITE = {
   ],
 
   functional: {
-    before: "assets/img/fm-before.png", after: "assets/img/fm-after.png",
+    before: "assets/img/fm-before.jpg", after: "assets/img/fm-after.png",
     drawioBefore: "assets/files/Waterpik_Functional_Model.drawio", drawioAfter: "assets/files/ArchRinse_Functional_Model.drawio"
   }
 };
