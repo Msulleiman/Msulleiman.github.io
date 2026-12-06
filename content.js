@@ -56,12 +56,12 @@ window.SITE = {
                  "The primary market is orthodontic patients: teens aged 11–19, whose parents usually buy the product, and adults aged 25–40. Retainer and implant wearers share the same problems, so they became the secondary market."],
           key: "Water flossing already works for braces. A 2024 meta-analysis found water jets reduce plaque and gum bleeding at least as well as string floss. What hasn't changed is the tip.",
           link: { text: "AlMoharib et al., Int. J. Dental Hygiene, 2024", url: "https://doi.org/10.1111/idh.12741" } },
-        { h: "What People Use Today", imgs: ["assets/img/ex-threader.jpg?v=2", "assets/img/ex-orthopick.jpg", "assets/img/ex-flosspick.jpg", "assets/img/ex-waterpik.jpg"],
-          cap: "Flossing under the wire, orthodontic floss pick (Platypus Ortho Flosser), floss pick and the Waterpik Cordless WF-20 I took apart.",
+        { h: "What People Use Today", imgs: ["assets/img/ex-threader.jpg?v=2", "assets/img/ex-orthopick.jpg", "assets/img/ex-flosspick.jpg?v=2", "assets/img/ex-waterpik.jpg"],
+          cap: "Flossing under the wire, orthodontic floss pick (Platypus Ortho Flosser), Oral-B Glide floss pick and the Waterpik Cordless WF-20 I took apart.",
           credits: [
             { text: "Flossing with braces (Tulsa Precision Dental, \"How to Floss Your Teeth with Braces\")", url: "https://tulsaprecisiondental.com/how-to-floss-your-teeth-with-braces/" },
             { text: "Platypus Orthodontic Flossers (Safco Dental Supply)", url: "https://www.safcodental.com/product/platypus-orthodontic-flossers" },
-            { text: "Floss pick: web image, source not recorded", url: "" },
+            { text: "Oral-B Glide 3D White Floss Picks (Oral-B)", url: "https://oralb.com/en-us/products/more-products/floss/glide-3d-white-floss-picks/" },
             { text: "Waterpik Cordless Pulse WF-20 (Waterpik product page)", url: "https://waterpik.com/products/dental-water-flosser/WF-20CD010" }
           ],
           body: ["Each tool solves part of the problem and leaves the rest to another one. Survey respondents use about three tools each, because none of them does the whole job."],
