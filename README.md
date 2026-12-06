@@ -10,11 +10,11 @@ You never need to touch the code to update the story.
 
 | What you want to change | File |
 |---|---|
-| Any text, number, caption, link or image path | `content.js` |
+| Any text, caption, link or image (each section is a list of “blocks”: picture on one side, writing on the other) | `content.js` |
 | Survey numbers behind the charts | `data/survey.js` |
 | House of Quality (needs, requirements, relationships) | `data/hoq.js` |
 | Pugh ratings and reasons (the +/0/− marks update themselves) | `data/pugh.js` |
-| Colors and fonts | the tokens at the top of `styles.css` |
+| Colors and fonts | the few variables at the top of `styles.css` |
 
 **Editing on GitHub:** open the file, click the pencil icon, make the change, then click **Commit changes**. The site updates in about a minute.
 
