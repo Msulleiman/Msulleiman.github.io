@@ -84,7 +84,7 @@
     const ink = css("--ink"), soft = css("--soft"), acc = css("--accent");
     svChart = new Chart($("#svCanvas"), {
       type: "bar",
-      data: { labels: t.rows.map((r) => wrap(r[0], 16)), datasets: [{ data: t.rows.map((r) => r[1]), backgroundColor: t.rows.map((_, i) => (i === 0 ? acc : "#3A3631")), barPercentage: 0.7 }] },
+      data: { labels: t.rows.map((r) => wrap(r[0], 16)), datasets: [{ data: t.rows.map((r) => r[1]), backgroundColor: t.rows.map((_, i) => (i === 0 ? css("--coral") : css("--aqua"))), barPercentage: 0.7 }] },
       options: { indexAxis: "y", responsive: true, maintainAspectRatio: false, animation: { duration: 400 },
         plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => `${t.fmt(c.raw)} · ${t.rows[c.dataIndex][2]}` } } },
         scales: { x: { min: t.min, max: t.max, grid: { color: "#EEE7DD" }, ticks: { color: soft } },

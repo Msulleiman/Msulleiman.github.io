@@ -1,16 +1,28 @@
 /* A quiet, editorial case-study layout: warm paper, black type, one accent.
    Change the colors here. */
 :root{
-  --paper:#F9F2E8;      /* page background */
-  --ink:#111111;        /* text */
-  --soft:#555049;       /* captions, secondary text */
-  --rule:#9A948B;       /* thin dividing lines */
+  --paper:#FAF9F6;      /* page background */
+  --band:#F1F6F7;       /* every other phase */
+  --ink:#10212F;        /* text */
+  --soft:#5A6B78;       /* captions, secondary text */
+  --rule:#C9D3DA;       /* thin dividing lines */
   --white:#FFFFFF;      /* picture frames */
-  --accent:#C8551F;     /* ArchRinse orange: links and small highlights */
-  --good:#2F7A4F; --bad:#B23A3A;
-  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;
+  --line:#E2E8EC;
+  --aqua:#0B8FB0; --teal:#0E9F8A; --indigo:#5560D6; --coral:#EE6A3A; --amber:#E39B26; --rose:#D24C7E;
+  --aqua-soft:#E2F4F8; --teal-soft:#E1F5F1; --indigo-soft:#ECEDFB; --coral-soft:#FDEDE5; --amber-soft:#FCF2DF; --rose-soft:#FBE8F0;
+  --accent:var(--aqua); --accent-soft:var(--aqua-soft);
+  --good:#119C6B; --bad:#D64545;
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --head:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   color-scheme:light;
 }
+/* each phase has its own colour, as before */
+#research{--accent:var(--aqua);--accent-soft:var(--aqua-soft)}
+#define{--accent:var(--teal);--accent-soft:var(--teal-soft)}
+#ideate{--accent:var(--indigo);--accent-soft:var(--indigo-soft)}
+#select{--accent:var(--coral);--accent-soft:var(--coral-soft)}
+#prototype{--accent:var(--amber);--accent-soft:var(--amber-soft)}
+#next{--accent:var(--rose);--accent-soft:var(--rose-soft)}
 [hidden]{display:none!important}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
@@ -177,6 +189,41 @@ table.pugh{width:100%;min-width:640px;border-collapse:collapse;font-size:15px;li
 .spots li{display:flex;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid #DDD3C4;cursor:pointer;font-size:17px;line-height:1.45}
 .spots li b{min-width:22px}
 .spots li.on{color:var(--accent)}
+
+
+/* colour layer */
+h1,h2,h4,.logo span{font-family:var(--head)}
+h1.title{font-weight:600;letter-spacing:-.03em;background:linear-gradient(100deg,var(--aqua),var(--teal) 55%,var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
+.phase:nth-of-type(even){background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax);padding-bottom:56px}
+.phase h2{color:var(--ink)}
+.phase h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin-top:12px}
+.phase h4{color:var(--accent)}
+.phase .pause{background:var(--accent);opacity:.45}
+.block .words p.key{color:var(--ink);border-left:4px solid var(--accent);padding-left:14px}
+.frame{border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(16,33,47,.05),0 8px 22px rgba(16,33,47,.06)}
+.chart,.hoq-box,.pugh-box,.norman{border:1px solid var(--line);border-radius:14px}
+.fm img,.cover img{border-radius:14px;border:1px solid var(--line)}
+.hl dt{color:var(--aqua)}
+.hl dt:nth-of-type(2){color:var(--teal)}.hl dt:nth-of-type(3){color:var(--coral)}
+.meta b{color:var(--aqua)}
+.jump a{color:var(--ink)}
+.jump a:nth-child(1){color:var(--aqua)}.jump a:nth-child(2){color:var(--teal)}.jump a:nth-child(3){color:var(--indigo)}.jump a:nth-child(4){color:var(--coral)}.jump a:nth-child(5){color:var(--amber)}.jump a:nth-child(6){color:var(--rose)}
+.plain th{border-bottom-color:var(--accent)}
+.hoq .on{background:var(--accent-soft)}
+.hoq td.c[data-v="9"]{background:var(--teal);color:#fff}
+.hoq td.c[data-v="3"]{background:color-mix(in srgb,var(--teal) 40%,#fff);color:var(--ink)}
+.hoq td.c[data-v="1"]{background:color-mix(in srgb,var(--teal) 14%,#fff);color:var(--ink)}
+.hoq .bar{background:var(--coral)}.hoq .top{color:var(--coral)}
+.pugh .datum{background:var(--coral-soft)}
+.pugh tr.crit:hover td.datum{background:var(--coral-soft)}
+.pugh .p{color:var(--good)}.pugh .m{color:var(--bad)}
+.sum tr.win td{color:var(--coral)}
+.norman button{background:var(--amber)}
+.norman button[aria-pressed="true"]{background:var(--coral)}
+.spots li.on{color:var(--coral)}
+.foot{background:var(--ink);color:var(--paper);border-top:0}
+.foot a{color:var(--paper)}
+.logo span{text-decoration-color:var(--aqua)}
 
 /* footer */
 .foot{margin-top:110px;padding:40px 0 max(40px,env(safe-area-inset-bottom,0px));border-top:1px solid var(--rule);font-size:15px}
