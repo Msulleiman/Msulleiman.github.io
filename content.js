@@ -60,7 +60,7 @@ window.SITE = {
           cap: "Flossing under the wire, orthodontic floss pick (Platypus Ortho Flosser), floss pick and the Waterpik Cordless WF-20 I took apart.",
           credits: [
             { text: "Flossing with braces (Tulsa Precision Dental, \"How to Floss Your Teeth with Braces\")", url: "https://tulsaprecisiondental.com/how-to-floss-your-teeth-with-braces/" },
-            { text: "Platypus Ortho Flosser (Henry Schein product page)", url: "https://www.henryschein.com/us-en/dental/p/preventive/floss/platypus-ortho-flosser/7310158" },
+            { text: "Platypus Orthodontic Flossers (Safco Dental Supply)", url: "https://www.safcodental.com/product/platypus-orthodontic-flossers" },
             { text: "Floss pick: web image, source not recorded", url: "" },
             { text: "Waterpik Cordless Pulse WF-20 (Waterpik product page)", url: "https://waterpik.com/products/dental-water-flosser/WF-20CD010" }
           ],
