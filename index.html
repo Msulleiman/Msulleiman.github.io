@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>ArchRinse · Mariam Sulleiman</title>
+<meta name="description" content="ArchRinse: redesigning the Waterpik water flosser for people with braces. Needfinding, House of Quality, concept selection and prototypes by Mariam Sulleiman.">
+<meta property="og:title" content="ArchRinse · a water flosser built for braces">
+<meta property="og:description" content="A product design case study by Mariam Sulleiman, UT Austin.">
+<meta property="og:image" content="assets/img/hero.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="topbar" id="top">
+  <div class="topbar__inner">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">ArchRinse</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#mission">Mission</a>
+      <a href="#needs">Needs</a>
+      <a href="#hoq">Requirements</a>
+      <a href="#functional">Function</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#pugh">Selection</a>
+      <a href="#proto1">Prototypes</a>
+      <a href="#beta">Next</a>
+    </nav>
+    <div class="topbar__actions">
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light or dark theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+      <button class="iconbtn menu" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero"></section>
+  <section class="band band--process" id="process" aria-label="Design process"></section>
+  <section class="section" id="mission" data-phase="1"></section>
+  <section class="section section--alt" id="existing" data-phase="1"></section>
+  <section class="section" id="needs" data-phase="1"></section>
+  <section class="section section--alt" id="persona" data-phase="2"></section>
+  <section class="section" id="hoq" data-phase="2"></section>
+  <section class="section section--alt" id="functional" data-phase="2"></section>
+  <section class="section" id="ideas" data-phase="3"></section>
+  <section class="section section--alt" id="pugh" data-phase="4"></section>
+  <section class="section" id="proto1" data-phase="5"></section>
+  <section class="section section--alt" id="norman" data-phase="5"></section>
+  <section class="section" id="final" data-phase="6"></section>
+  <section class="section section--alt" id="beta" data-phase="6"></section>
+  <section class="section" id="future" data-phase="6"></section>
+</main>
+
+<footer class="footer" id="contact"></footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" type="button" aria-label="Close image">×</button>
+  <button class="lightbox__nav lightbox__prev" type="button" aria-label="Previous image">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lightbox__nav lightbox__next" type="button" aria-label="Next image">›</button>
+</div>
+
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script src="content.js"></script>
+<script src="data/survey.js"></script>
+<script src="data/hoq.js"></script>
+<script src="data/pugh.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
