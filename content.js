@@ -50,8 +50,7 @@ window.SITE = {
       intro: "Before sketching anything, I wanted to understand how braces wearers actually clean their teeth and where today's tools let them down.",
       blocks: [
         { h: "Why I Took This On", text: true,
-          body: ["I wear braces myself, and that is why I chose to redesign a water flosser for people with braces. Getting floss around the wires and between the teeth is a challenge, and it only gets harder as treatment goes on and the teeth and wires tighten.",
-                 "One time, I was using a Platypus floss pick between my molars when the floss got stuck on my wires. I had to cut it out with scissors."] },
+          body: ["Having braces myself is what inspired me to redesign a water flosser specifically for orthodontic patients. Flossing around brackets and wires is already a daily challenge, and it only gets harder as treatment progresses—as your teeth shift and tighten, the wires tighten with them. I learned this the hard way when a Platypus floss pick got tangled in the wires between my molars, and I couldn't get it out, so I had to cut it with scissors."] },
         { h: "Mission Statement", img: "assets/img/casing-sketch.jpg", cap: "My first dimension sketch of the casing.",
           body: ["The mission was simple: make flossing easier, quicker and portable for people with braces.",
                  "The primary market is orthodontic patients: teens aged 11–19, whose parents usually buy the product, and adults aged 25–40. Retainer and implant wearers share the same problems, so they became the secondary market."],
