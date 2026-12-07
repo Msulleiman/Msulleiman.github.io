@@ -149,7 +149,7 @@ window.SITE = {
       id: "prototype", title: "Prototyping and Testing",
       intro: "I built quickly, put each version in people's hands, and changed the design based on what they told me.",
       blocks: [
-        { h: "Prototype 1", imgs: ["assets/img/p1-photo.jpg", "assets/img/p1-cad.png"], cap: "Prototype 1, printed at half scale, and its CAD.",
+        { h: "Prototype 1", imgs: ["assets/img/p1-photo.jpg", "assets/img/p1-cad.png?v=2"], cap: "Prototype 1, printed at half scale, and its CAD.",
           body: ["The first prototype was a half-scale print, cheap and fast, so people could hold it and react."],
           key: "The feedback was specific, and it reshaped the tip." },
         { h: "Key Changes from Feedback", img: "assets/img/tip-states.png", cap: "The new tip: retracted, extended (+14.8 mm) and bent 36°.",
