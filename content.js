@@ -177,7 +177,7 @@ window.SITE = {
       id: "next", title: "What's Next",
       intro: "The beta CAD is modelled and ready to print. Next, it has to prove the House of Quality targets on real hardware.",
       blocks: [
-        { h: "Beta Prototype Plan", img: "assets/img/v2-render-side.png", cap: "Beta CAD, side view.",
+        { h: "Beta Prototype Plan", img: "assets/img/beta-final-labelled.png", cap: "ArchRinse Beta Final, labelled. Click to enlarge.",
           steps: ["Measure the real donor unit and update the CAD with the prototype 2 feedback.",
                   "Test an outer tank against the built-in one, and grow the capacity toward 70 mL.",
                   "Run leak and flow tests, then measure debris removal on a typodont with brackets.",
