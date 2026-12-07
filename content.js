@@ -34,8 +34,8 @@ window.SITE = {
       ["Timeline", "Aug. 2026 – Dec. 2026"]
     ],
     highlights: [
-      ["Challenge", "People with braces juggle threaders, floss picks and water flossers to clean around their brackets, and water flossers still spray everywhere. I set out to redesign the Waterpik Cordless WF-20 so it works properly with braces."],
-      ["Result", "ArchRinse: a slim cordless flosser built around a real pump core, with a U-shaped tip that sprays both sides of a bracket at once and a neck that telescopes and bends to reach the back teeth."],
+      ["Challenge", "People with braces juggle threaders, floss picks and water flossers to clean around their brackets, between their teeth and along the gums. However, these methods are usually time-consuming, and each has its limitations. Water flossers offer a quick approach that needs less skill, but the current orthodontic floss tips are not effective, and people complain about water spraying everywhere. I therefore set out to redesign the Waterpik Cordless WF-20 with the orthodontic tip so it works properly with braces."],
+      ["Result", "ArchRinse: a slim cordless flosser with a U-shaped tip that sprays both sides of a bracket and teeth at once, and a neck that telescopes and bends to reach the back teeth."],
       ["Methods", "Customer interviews, observations, a 26-person survey, a 22 × 25 House of Quality, functional modelling, 6-3-5, design by analogy, TRIZ, five Pugh charts and two rounds of prototype feedback."]
     ],
     highlightImgs: [
