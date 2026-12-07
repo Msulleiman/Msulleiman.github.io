@@ -109,8 +109,8 @@ window.SITE = {
                                       "Skips flossing on rushed mornings and anywhere away from home."] }],
           scenario: "It's 11 p.m. and Maya has just finished grading 40 reports for the course she TAs, with a chapter draft due to her advisor the next day. Maya wakes up late, checks her schedule for the day which reads: orthodontist adjustment, 8 a.m., before her 9:30 am meeting with her advisor. She rushes to the bathroom, digs the water flosser out from behind her face wash, refills it with warm water, and blasts her teeth at the sink to save time. Her gums bleed, water splashes everywhere, and she still isn't sure she got under every wire." },
         { h: "Key Takeaways", text: true,
-          body: ["The research pointed to five needs that matter most to braces wearers:"],
-          steps: ["Remove food from the brackets and wires.", "Pass under the wire easily.", "Reach the back teeth.", "Finish quickly.", "Fill and empty without fuss."] }
+          body: ["The research pointed to six needs that matter most to braces wearers:"],
+          steps: ["Remove food debris from between teeth, brackets and wires.", "Reach tight spaces around teeth and brackets easily.", "Reach the back teeth.", "Finish quickly.", "Fill and empty easily.", "Clean gently on sore teeth and sensitive gums."] }
       ]
     },
     {
