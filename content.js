@@ -127,9 +127,10 @@ window.SITE = {
                  "That job stays the same in the redesign. What changes is how the flosser does it."] },
         { h: "Functional Model, Before and After", widget: "fm",
           body: ["I drew the functional model of the Waterpik first, then redrew it for ArchRinse. The orange blocks in the second version are the parts I changed."],
-          list: ["The removable tank becomes a built-in tank with a side fill plug.",
-                 "The single orthodontic jet becomes a U-fork that sprays both sides of the bracket.",
-                 "The rigid nozzle becomes a telescoping, bendable neck, so you stop twisting your wrist.",
+          list: ["The fill slot and water tank become a slip-off tank you fill at the tap (about 79 mL).",
+                 "The intake tube becomes a dip tube linked through the bulkhead, sealed by an O-ring and held by an inner latch.",
+                 "The single orthodontic jet becomes a U-fork tip with 6 holes that sprays both sides at once.",
+                 "The tip connector becomes a telescoping, bendable neck, so you stop twisting your wrist.",
                  "The pressure button becomes a P1–P3 slider, and the on/off slider becomes a latching button.",
                  "The pump stays the same, so the core is proven."] }
       ]
@@ -242,7 +243,7 @@ window.SITE = {
   ],
 
   functional: {
-    before: "assets/img/fm-before.jpg?v=3", after: "assets/img/fm-after.png",
+    before: "assets/img/fm-before.jpg?v=3", after: "assets/img/fm-after.jpg?v=2",
     drawioBefore: "assets/files/Waterpik_Functional_Model.drawio", drawioAfter: "assets/files/ArchRinse_Functional_Model.drawio"
   }
 };
