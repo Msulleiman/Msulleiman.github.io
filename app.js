@@ -119,12 +119,12 @@
       const e = H.ers[c]; clear(); $$(`.hoq [data-c="${c}"]`).forEach((x) => x.classList.add("on"));
       const linked = H.needs.filter((n) => n.rel[e.id]).sort((a, b) => b.rel[e.id] - a.rel[e.id]);
       const roof = H.roof.filter((r) => r.a === e.id || r.b === e.id);
-      $("#hoqDetail").innerHTML = `<strong>${e.id}. ${esc(e.name)}</strong>Target ${esc(e.target)} ${esc(e.unit)} · ${e.dir === "↑" ? "higher is better" : "lower is better"} · absolute importance ${e.abs}, relative importance ${pct(e.rel)}, rank ${e.rank} of ${H.ers.length}.<br>Linked to ${linked.length} needs, most strongly: ${linked.slice(0, 3).map((n) => esc(short(n.need))).join("; ")}.${roof.length ? `<br>Trade-off: ${esc(roof[0].why)}` : ""}`;
+      $("#hoqDetail").innerHTML = `<strong>${e.id}. ${esc(e.name)}</strong>Target ${esc(e.target)} ${esc(e.unit)}; ${e.dir === "↑" ? "higher is better" : "lower is better"}; absolute importance ${e.abs}, relative importance ${pct(e.rel)}, rank ${e.rank} of ${H.ers.length}.<br>Linked to ${linked.length} needs, most strongly: ${linked.slice(0, 3).map((n) => esc(short(n.need))).join("; ")}.${roof.length ? `<br>Trade-off: ${esc(roof[0].why)}` : ""}`;
     };
     const showNeed = (r) => {
       const n = H.needs[r]; clear(); $$(`.hoq [data-r="${r}"]`).forEach((x) => x.classList.add("on"));
       const ers = Object.entries(n.rel).sort((a, b) => b[1] - a[1]).map(([id, v]) => `${id} ${esc(H.ers.find((x) => x.id === id).name)} (${v})`);
-      $("#hoqDetail").innerHTML = `<strong>${esc(n.need)}</strong>Relative importance ${n.imp} of 5 · ${esc(n.group)}.<br>Measured by: ${ers.join("; ")}.`;
+      $("#hoqDetail").innerHTML = `<strong>${esc(n.need)}</strong>Relative importance ${n.imp} of 5; ${esc(n.group)}.<br>Measured by: ${ers.join("; ")}.`;
     };
     W("hoq").addEventListener("click", (e) => {
       const er = e.target.closest("th.er"), nd = e.target.closest("th.need[data-r]"), c = e.target.closest("td.c");
