@@ -49,7 +49,7 @@ window.SITE = {
       id: "research", title: "Research Phase",
       intro: "Before sketching anything, I wanted to understand how braces wearers actually clean their teeth and where today's tools let them down.",
       blocks: [
-        { h: "Why I Took This On", text: true,
+        { h: "Why I Took This On", img: "assets/img/me-braces.jpg", cap: "Me, with my braces.",
           body: ["Having braces myself is what inspired me to redesign a water flosser specifically for orthodontic patients. Flossing around brackets and wires is already a daily challenge, and it only gets harder as treatment progresses—as your teeth shift and tighten, the wires tighten with them. I learned this the hard way when a Platypus floss pick got tangled in the wires between my molars, and I couldn't get it out, so I had to cut it with scissors."] },
         { h: "Mission Statement", img: "assets/img/casing-sketch.jpg", cap: "My first dimension sketch of the casing.",
           body: ["The mission was simple: make flossing easier, quicker and portable for people with braces.",
