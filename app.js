@@ -35,6 +35,8 @@
   }
   function media(b) {
     if (b.widget) return `<div data-widget="${b.widget}"></div>`;
+    const vid0 = b.video ? `<div class="frame vid"><video src="${esc(b.video.src)}" poster="${esc(b.video.poster || "")}" controls muted loop playsinline preload="metadata"></video></div><p class="cap">${esc(b.video.cap)}</p>` : "";
+    if (b.figs) return b.figs.map((f) => pic(f.img, f.cap.replace(/\. Click to enlarge\.$/, "")) + `<p class="cap">${esc(f.cap)}</p>`).join("") + vid0;
     const list = b.imgs || (b.img ? [b.img] : []);
     const caps = (b.cap || "").replace(/\.$/, "");
     const inner = list.length > 1

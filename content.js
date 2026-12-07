@@ -177,7 +177,11 @@ window.SITE = {
       id: "next", title: "What's Next",
       intro: "The beta CAD is modelled and ready to print. Next, it has to prove the House of Quality targets on real hardware.",
       blocks: [
-        { h: "Beta Prototype Plan", img: "assets/img/beta-final-labelled.png", cap: "ArchRinse Beta Final, labelled. Click to enlarge.",
+        { h: "Beta Prototype Plan",
+          figs: [{ img: "assets/img/beta-final-labelled.png", cap: "ArchRinse Beta Final, labelled. Click to enlarge." },
+                 { img: "assets/img/beta-final-drawing.png", cap: "Assembly drawing: exploded, isometric, front, side and top views, with the parts list. Click to enlarge." }],
+          video: { src: "assets/img/beta-final-simulation.mp4", poster: "assets/img/beta-final-simulation-poster.jpg", cap: "Simulation of how ArchRinse Beta Final works: refill, power latch, P1–P3 slider, water path, telescoping and bending tip, spray." },
+          file: { text: "Download the assembly drawing (PDF)", url: "assets/files/ArchRinse_Beta_Final_Assembly_Drawing.pdf" },
           steps: ["Measure the real donor unit and update the CAD with the prototype 2 feedback.",
                   "Test an outer tank against the built-in one, and grow the capacity toward 70 mL.",
                   "Run leak and flow tests, then measure debris removal on a typodont with brackets.",
