@@ -30,7 +30,7 @@ window.SITE = {
     coverCap: "From left: prototype 1, the works-like rig, and ArchRinse Beta Final.",
     meta: [
       ["Course", "ME 392M Product Design, UT Austin"],
-      ["Role", "Design research, CAD and prototyping"],
+      ["Role", "Designer (Reverse engineering, research, user testing, CAD and prototyping)"],
       ["Timeline", "Aug. 2026 – Dec. 2026"]
     ],
     highlights: [
@@ -180,8 +180,7 @@ window.SITE = {
           table: [["Turn the U-fork horizontal", "The fork now lies flat along the teeth"],
                   ["Make it long enough for several teeth", "Six ports spread over three teeth"],
                   ["Latching onto the braces isn't sustainable", "Nothing clips to the brackets; the fork is placed and moved by hand"],
-                  ["Make the neck telescoping", "The neck extends about 15 mm and bends on a wire core"],
-                  ["The body is too big", "A slimmer casing sized around the donor core"]] },
+                  ["Make the neck telescoping", "The neck extends about 15 mm and bends on a wire core"]] },
         { h: "Prototype 2: Looks-Like and Work\u2011like with Norman's Principles Incorporated", widget: "norman",
           cap: "Norman's principles, numbered on the render.",
           side: { img: "assets/img/v2-labelled.png?v=3", cap: "ArchRinse Prototype 2" },
