@@ -30,6 +30,8 @@
     if (b.list) h += `<ul>${b.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
     if (b.steps) h += `<ol>${b.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
     if (b.table) h += table(b.tableHead, b.table);
+    if (b.sections) h += b.sections.map((s) => `<p class="sub">${esc(s.h)}</p><ul>${s.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`).join("");
+    if (b.scenario) h += `<p class="sub">Scenario</p><p>${esc(b.scenario)}</p>`;
     if (b.file) h += `<p><a href="${esc(b.file.url)}" download>${esc(b.file.text)}</a></p>`;
     return h;
   }
