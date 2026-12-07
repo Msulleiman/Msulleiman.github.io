@@ -198,10 +198,12 @@ window.SITE = {
       id: "next", title: "What's Next",
       intro: "The beta CAD is modelled and ready to print. Next, it has to prove the House of Quality targets on real hardware.",
       blocks: [
-        { h: "Beta Prototype",
-          figs: [{ img: "assets/img/beta-final-labelled.png", cap: "ArchRinse Beta Final, labelled. Click to enlarge." },
-                 { img: "assets/img/beta-final-drawing.png", cap: "Assembly drawing: exploded, isometric, front, side and top views, with the parts list. Click to enlarge." }],
-          video: { src: "assets/img/beta-final-simulation.mp4", poster: "assets/img/beta-final-simulation-poster.jpg", cap: "Simulation of how ArchRinse Beta Final works: refill, power latch, P1–P3 slider, water path, telescoping and bending tip, spray." },
+        { h: "Beta Prototype", widget: "norman2",
+          body: ["I carried Don Norman's design principles into the final design so a first-time user can work it out without instructions. Click the numbers on the render."],
+          cap: "Norman's principles on ArchRinse Beta Final.",
+          side: { img: "assets/img/beta-final-labelled.png", cap: "ArchRinse Beta Final, labelled. Click to enlarge." },
+          row2: [{ img: "assets/img/beta-final-drawing.png", cap: "Assembly drawing: exploded, isometric, front, side and top views, with the parts list. Click to enlarge." },
+                 { video: { src: "assets/img/beta-final-simulation.mp4", poster: "assets/img/beta-final-simulation-poster.jpg" }, cap: "Simulation of how ArchRinse Beta Final works: refill, power latch, P1–P3 slider, water path, telescoping and bending tip, spray." }],
           file: { text: "Download the assembly drawing (PDF)", url: "assets/files/ArchRinse_Beta_Final_Assembly_Drawing.pdf" },
           tableHead: ["Requirement", "Pass mark"],
           table: [["Debris removed at the brackets and between teeth", "≥ 90%"], ["Full-mouth cleaning time", "≤ 60 s"], ["Tip thickness", "≤ 2.0 mm"],
@@ -225,6 +227,19 @@ window.SITE = {
       { x: 58, y: 32, name: "Constraint", text: "The tip snaps into its socket only one way." },
       { x: 66, y: 47, name: "Mapping", text: "The slider's position maps directly to pressure: P1, P2 or P3." },
       { x: 66, y: 55, name: "Feedback", text: "The power button clicks and latches, so you know it's on." }
+    ]
+  },
+
+  norman2: {
+    image: "assets/img/beta-final-norman.png",
+    alt: "ArchRinse Beta Final render with numbered markers",
+    spots: [
+      { x: 49.5, y: 11.3, name: "Affordance", text: "The U-fork's shape fits over the teeth one obvious way, with the holes facing the gaps." },
+      { x: 49.5, y: 30.4, name: "Signifier", text: "Rings on the telescoping tube mark each length setting." },
+      { x: 46.2, y: 40.3, name: "Constraint", text: "The keyed tip socket only lets the tip click in one way." },
+      { x: 38.8, y: 55.1, name: "Mapping", text: "The slider's position maps directly to pressure: P1 at the top, P3 at the bottom, with matching dots." },
+      { x: 38.8, y: 63.3, name: "Feedback", text: "The power latch clicks and stays down, and the light by the slider shows it's on." },
+      { x: 39.8, y: 83.8, name: "Signifier", text: "Grip lines and down arrows on the tank show where to hold it and which way to slide it off." }
     ]
   },
 

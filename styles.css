@@ -279,3 +279,4 @@ h1.title{font-weight:600;letter-spacing:-.03em;background:linear-gradient(100deg
 @media (max-width:900px){.pgrid{grid-template-columns:1fr}}
 .pcard .sub{font-weight:700;margin:0 0 10px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--teal)}
 .pcard.scen p:last-child{font-size:16px}
+.pair.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:22px}
