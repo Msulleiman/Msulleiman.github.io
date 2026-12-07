@@ -23,6 +23,7 @@
 
   function words(b) {
     let h = `<h4>${esc(b.h)}</h4>` + paras(b.body);
+    if (b.voc) h += `<div class="voc"><p class="voc-t">${esc(b.voc.title)}</p><div class="voc-g"><div><p class="voc-h like">Likes</p><ul>${b.voc.likes.map((q) => `<li>“${esc(q)}”</li>`).join("")}</ul></div><div><p class="voc-h dis">Dislikes</p><ul>${b.voc.dislikes.map((q) => `<li>“${esc(q)}”</li>`).join("")}</ul></div></div></div>`;
     if (b.key) h += `<p class="key">${esc(b.key)}</p>`;
     if (b.link) h += `<a class="src" href="${esc(b.link.url)}" target="_blank" rel="noopener">${esc(b.link.text)}</a>`;
     h += paras(b.body2);

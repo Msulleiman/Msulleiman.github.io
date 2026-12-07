@@ -151,6 +151,7 @@ window.SITE = {
       blocks: [
         { h: "Prototype 1", imgs: ["assets/img/p1-photo.jpg", "assets/img/p1-cad.png?v=2"], cap: "Prototype 1, printed at half scale, and its CAD.",
           body: ["The first prototype was a half-scale print, cheap and fast, so people could hold it and react."],
+          voc: {"title": "Voice of Customer: Prototype 1 (looks-like)", "likes": ["I like the U-fork design… it can easily target where needs flossing without making a mess.", "The wire-core neck is a good idea!"], "dislikes": ["I don't think latching onto braces is good, and it's not sustainable.", "I would make the U-fork horizontal instead, and then maybe I can be able to floss between more than one tooth at a time.", "This current design might not reach the back teeth."]},
           key: "The feedback was specific, and it reshaped the tip." },
         { h: "Key Changes from Feedback", img: "assets/img/tip-states.png", cap: "The new tip: retracted, extended (+14.8 mm) and bent 36°.",
           tableHead: ["What users said", "What I changed"],
@@ -165,6 +166,7 @@ window.SITE = {
           body: ["For the second version, I used Don Norman's design principles so a first-time user could work it out without instructions. Click the numbers on the render.",
                  "The casing follows my dimension sketch: 220 mm tall, 55 mm across at the base and 30 mm at the top."],
           list: ["P1–P3 pressure slider, 40 mm from the top", "Latching power button and side USB-C port", "Fill port with plug and a snap-fit bottom cover", "Telescoping, bendable neck with the U-fork tip"],
+          voc: {"title": "Voice of Customer: Prototype 2 (works-like and looks-like)", "likes": ["I like it… I target between the teeth, and I am not afraid of water spraying all over my mouth and accidentally swallowing the water.", "I could bend to a position that aligns well with back teeth or any part of my teeth, which is cool… I don't need to turn or flex the hand or wrist much, especially for the upper teeth.", "I like that it is extendable!", "This design keeps water spray and splash contained within a certain radius, unlike the current tip design, which could spray all over your surroundings if the tip isn't in your mouth during use."], "dislikes": ["Fork size seems too big to fit into the mouth comfortably.", "A little scared about the edges, maybe make it more rounded.", "It doesn't seat comfortably on the teeth."]},
           key: "Users asked me to remove the fillet on the fork, make the fork smaller and round off the edges." },
         { h: "Works-Like Prototype", imgs: ["assets/img/donor-core.jpg", "assets/img/workslike-rig.jpg", "assets/img/v2-cutaway.png"], cap: "The donor core, the works-like rig with the printed tip, and a section showing the core inside the casing.",
           body: ["Instead of building a pump from scratch, I kept the proven insides of a cordless flosser (pump, motor, battery and control board) and extended its hose into the tank compartment.",
