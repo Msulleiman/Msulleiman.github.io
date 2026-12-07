@@ -102,28 +102,29 @@
 
   /* ---------- widget: House of Quality ---------- */
   if (W("hoq")) {
-    const sym = { 9: "●", 3: "○", 1: "△" }, maxRel = Math.max(...H.ers.map((e) => e.rel)), short = (t) => t.replace(/^(The )?[Ff]losser /, "");
+    const short = (t) => t.replace(/^(The )?[Ff]losser /, ""), pct = (x) => (x * 100).toFixed(1) + "%";
     let rows = "", g = "";
     H.needs.forEach((n, r) => {
       if (n.group !== g) { rows += `<tr class="grp"><td colspan="${H.ers.length + 2}">${esc(n.group)}</td></tr>`; g = n.group; }
-      rows += `<tr><th class="need" data-r="${r}" scope="row">${esc(short(n.need))}</th><td class="wt">${n.imp}</td>${H.ers.map((e, c) => { const v = n.rel[e.id]; return `<td class="c" data-c="${c}" data-r="${r}" ${v ? `data-v="${v}" title="${esc(short(n.need))} / ${esc(e.name)}: ${v}"` : ""}>${v ? sym[v] : ""}</td>`; }).join("")}</tr>`;
+      rows += `<tr><th class="need" data-r="${r}" scope="row">${esc(short(n.need))}</th><td class="wt">${n.imp}</td>${H.ers.map((e, c) => { const v = n.rel[e.id]; return `<td class="c" data-c="${c}" data-r="${r}" ${v ? `data-v="${v}" title="${esc(short(n.need))} / ${esc(e.name)}: ${v}"` : ""}>${v || ""}</td>`; }).join("")}</tr>`;
     });
-    const ft = (label, f) => `<tr class="ft"><th colspan="2">${label}</th>${H.ers.map((e, c) => `<td data-c="${c}">${f(e)}</td>`).join("")}</tr>`;
-    W("hoq").innerHTML = `<div class="detail" id="hoqDetail" aria-live="polite"></div><div class="hoq-box"><div class="hoq-scroll"><table class="hoq"><thead><tr><th class="need">Customer need</th><th class="wt" title="Importance, 1 to 5">Wt</th>${H.ers.map((e, c) => `<th class="er" data-c="${c}" title="${esc(e.id + ". " + e.name)}"><span>${esc(e.name)}</span><b>${e.id}</b></th>`).join("")}</tr></thead><tbody>${rows}
-      ${ft("Direction", (e) => esc(e.dir))}${ft("Target", (e) => esc(e.target))}${ft("Unit", (e) => esc(e.unit))}
-      ${ft("Weight", (e) => `<span class="bar" style="height:${Math.round(3 + 20 * e.rel / maxRel)}px" title="${(e.rel * 100).toFixed(1)}%"></span>`)}${ft("Rank", (e) => `<span class="${e.rank <= 5 ? "top" : ""}">${e.rank}</span>`)}</tbody></table></div>
-      <p class="hoq-key">● strong (9) · ○ moderate (3) · △ weak (1). Wt = how important the need is, 1 to 5. Scroll sideways to see all 24 requirements.</p></div>`;
+    const ft = (label, f, cls = "ft") => `<tr class="${cls}"><th colspan="2">${label}</th>${H.ers.map((e, c) => `<td data-c="${c}">${f(e)}</td>`).join("")}</tr>`;
+    W("hoq").innerHTML = `<div class="detail" id="hoqDetail" aria-live="polite"></div><div class="hoq-box"><div class="hoq-scroll"><table class="hoq"><thead><tr><th class="need">Customer Needs</th><th class="wt" title="Relative Importance (1–5)"><span>Relative Importance (1–5)</span></th>${H.ers.map((e, c) => `<th class="er" data-c="${c}" title="${esc(e.id + ". " + e.name)}"><span>${esc(e.name)}</span><b>${e.id}</b></th>`).join("")}</tr></thead><tbody>
+      ${ft("Direction of Improvement", (e) => esc(e.dir), "ft dir")}${rows}
+      ${ft("Units", (e) => esc(e.unit))}${ft("Target Value", (e) => esc(e.target))}${ft("Absolute Importance", (e) => e.abs)}
+      ${ft("Relative Importance", (e) => pct(e.rel))}${ft("Ranked Importance", (e) => `<span class="${e.rank <= 5 ? "top" : ""}">${e.rank}</span>`)}</tbody></table></div>
+      <p class="hoq-key">9 = strong, 3 = moderate, 1 = weak, blank = none. Relative Importance (1–5) = how important each need is. Absolute Importance = Σ (need importance × relationship); Relative Importance = share of the total; Rank 1 = most important. Scroll sideways to see all ${H.ers.length} requirements.</p></div>`;
     const clear = () => $$(".hoq .on").forEach((x) => x.classList.remove("on"));
     const showER = (c) => {
       const e = H.ers[c]; clear(); $$(`.hoq [data-c="${c}"]`).forEach((x) => x.classList.add("on"));
       const linked = H.needs.filter((n) => n.rel[e.id]).sort((a, b) => b.rel[e.id] - a.rel[e.id]);
       const roof = H.roof.filter((r) => r.a === e.id || r.b === e.id);
-      $("#hoqDetail").innerHTML = `<strong>${e.id}. ${esc(e.name)}</strong>Target ${esc(e.target)} ${esc(e.unit)} · ${e.dir === "↑" ? "higher is better" : "lower is better"} · weight ${(e.rel * 100).toFixed(1)}%, rank ${e.rank} of ${H.ers.length}.<br>Linked to ${linked.length} needs, most strongly: ${linked.slice(0, 3).map((n) => esc(short(n.need))).join("; ")}.${roof.length ? `<br>Trade-off: ${esc(roof[0].why)}` : ""}`;
+      $("#hoqDetail").innerHTML = `<strong>${e.id}. ${esc(e.name)}</strong>Target ${esc(e.target)} ${esc(e.unit)} · ${e.dir === "↑" ? "higher is better" : "lower is better"} · absolute importance ${e.abs}, relative importance ${pct(e.rel)}, rank ${e.rank} of ${H.ers.length}.<br>Linked to ${linked.length} needs, most strongly: ${linked.slice(0, 3).map((n) => esc(short(n.need))).join("; ")}.${roof.length ? `<br>Trade-off: ${esc(roof[0].why)}` : ""}`;
     };
     const showNeed = (r) => {
       const n = H.needs[r]; clear(); $$(`.hoq [data-r="${r}"]`).forEach((x) => x.classList.add("on"));
       const ers = Object.entries(n.rel).sort((a, b) => b[1] - a[1]).map(([id, v]) => `${id} ${esc(H.ers.find((x) => x.id === id).name)} (${v})`);
-      $("#hoqDetail").innerHTML = `<strong>${esc(n.need)}</strong>Importance ${n.imp} of 5 · ${esc(n.group)}.<br>Measured by: ${ers.join("; ")}.`;
+      $("#hoqDetail").innerHTML = `<strong>${esc(n.need)}</strong>Relative importance ${n.imp} of 5 · ${esc(n.group)}.<br>Measured by: ${ers.join("; ")}.`;
     };
     W("hoq").addEventListener("click", (e) => {
       const er = e.target.closest("th.er"), nd = e.target.closest("th.need[data-r]"), c = e.target.closest("td.c");
