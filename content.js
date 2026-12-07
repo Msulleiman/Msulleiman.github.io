@@ -39,7 +39,7 @@ window.SITE = {
       ["Methods", "Customer interviews, observations, a 26-person survey, a 22 × 25 House of Quality, functional modelling, 6-3-5, design by analogy, TRIZ, five Pugh charts and two rounds of prototype feedback."]
     ],
     highlightImgs: [
-      { src: "assets/img/v2-labelled.png?v=2", alt: "ArchRinse Prototype 2" },
+      { src: "assets/img/v2-labelled.png?v=3", alt: "ArchRinse Prototype 2" },
       { src: "assets/img/donor-core.jpg", alt: "The donor pump core inside the works-like prototype" }
     ]
   },
@@ -162,10 +162,9 @@ window.SITE = {
                   ["The body is too big", "A slimmer casing sized around the donor core"]] },
         { h: "Prototype 2: Looks-Like and Work\u2011like with Norman's Principles Incorporated", widget: "norman",
           cap: "Norman's principles, numbered on the render.",
-          side: { img: "assets/img/v2-labelled.png?v=2", cap: "ArchRinse Prototype 2" },
-          body: ["For the second version, I used Don Norman's design principles so a first-time user could work it out without instructions. Click the numbers on the render.",
-                 "The casing follows my dimension sketch: 220 mm tall, 55 mm across at the base and 30 mm at the top."],
-          list: ["P1–P3 pressure slider, 40 mm from the top", "Latching power button and side USB-C port", "Fill port with plug and a snap-fit bottom cover", "Telescoping, bendable neck with the U-fork tip"],
+          side: { img: "assets/img/v2-labelled.png?v=3", cap: "ArchRinse Prototype 2" },
+          body: ["For the second version, I used Don Norman's design principles so a first-time user could work it out without instructions. Click the numbers on the render."],
+          list: ["P1–P3 pressure slider", "Latching power button and side USB-C port", "Fill port with plug and a snap-fit bottom cover", "Telescoping, bendable neck with the U-fork tip"],
           voc: {"title": "Voice of Customer: Prototype 2 (works-like and looks-like)", "likes": ["I like it… I target between the teeth, and I am not afraid of water spraying all over my mouth and accidentally swallowing the water.", "I could bend to a position that aligns well with back teeth or any part of my teeth, which is cool… I don't need to turn or flex the hand or wrist much, especially for the upper teeth.", "I like that it is extendable!", "This design keeps water spray and splash contained within a certain radius, unlike the current tip design, which could spray all over your surroundings if the tip isn't in your mouth during use."], "dislikes": ["Fork size seems too big to fit into the mouth comfortably.", "A little scared about the edges, maybe make it more rounded.", "It doesn't seat comfortably on the teeth."]},
           key: "Users asked me to remove the fillet on the fork, make the fork smaller and round off the edges." },
         { h: "Works-Like Prototype", imgs: ["assets/img/donor-core.jpg", "assets/img/workslike-rig.jpg", "assets/img/v2-cutaway.png"], cap: "The donor core, the works-like rig with the printed tip, and a section showing the core inside the casing.",
