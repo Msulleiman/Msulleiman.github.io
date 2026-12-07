@@ -177,24 +177,20 @@ window.SITE = {
       id: "next", title: "What's Next",
       intro: "The beta CAD is modelled and ready to print. Next, it has to prove the House of Quality targets on real hardware.",
       blocks: [
-        { h: "Beta Prototype Plan",
+        { h: "Beta Prototype",
           figs: [{ img: "assets/img/beta-final-labelled.png", cap: "ArchRinse Beta Final, labelled. Click to enlarge." },
                  { img: "assets/img/beta-final-drawing.png", cap: "Assembly drawing: exploded, isometric, front, side and top views, with the parts list. Click to enlarge." }],
           video: { src: "assets/img/beta-final-simulation.mp4", poster: "assets/img/beta-final-simulation-poster.jpg", cap: "Simulation of how ArchRinse Beta Final works: refill, power latch, P1–P3 slider, water path, telescoping and bending tip, spray." },
           file: { text: "Download the assembly drawing (PDF)", url: "assets/files/ArchRinse_Beta_Final_Assembly_Drawing.pdf" },
-          steps: ["Measure the real donor unit and update the CAD with the prototype 2 feedback.",
-                  "Test an outer tank against the built-in one, and grow the capacity toward 70 mL.",
-                  "Run leak and flow tests, then measure debris removal on a typodont with brackets.",
-                  "Test with at least five people with braces: timed sessions and a usability questionnaire."],
           tableHead: ["Requirement", "Pass mark"],
-          table: [["Debris removed at the brackets", "≥ 90%"], ["Full-mouth cleaning time", "≤ 60 s"], ["Tip thickness", "≤ 2.0 mm"],
-                  ["Water escaping the mouth", "≤ 10 mL per minute"], ["Leakage when held upside down for 60 s", "≤ 1 mL"],
+          table: [["Debris removed at the brackets and between teeth", "≥ 90%"], ["Full-mouth cleaning time", "≤ 60 s"], ["Tip thickness", "≤ 2.0 mm"],
+                  ["Water escaping mouth zone", "≤ 10 mL per minute"], ["Leakage when held upside down for 60 s", "≤ 1 mL"],
                   ["Fill and drain time", "≤ 20 s"], ["Usability score (SUS)", "≥ 80"]] },
         { h: "Future Work", text: true,
-          list: ["Update the functional model once the tank and fork are final.",
-                 "Simulate the flow through the six fork ports before making tooling.",
-                 "Test the back-wash shroud idea from TRIZ against the splash target.",
-                 "Keep the price at or under $40: 14 of 26 survey respondents would spend less than that."] }
+          list: ["Design electrical schematics.",
+                 "3D print beta prototype and assemble with electronics.",
+                 "Conduct function and performance testing, e.g. run leak and flow tests, measure debris removal.",
+                 "Test with at least five people with braces: timed sessions and a usability questionnaire."] }
       ]
     }
   ],
