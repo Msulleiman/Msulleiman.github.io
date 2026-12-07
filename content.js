@@ -36,7 +36,7 @@ window.SITE = {
     highlights: [
       ["Challenge", "People with braces juggle threaders, floss picks and water flossers to clean around their brackets, and water flossers still spray everywhere. I set out to redesign the Waterpik Cordless WF-20 so it works properly with braces."],
       ["Result", "ArchRinse: a slim cordless flosser built around a real pump core, with a U-shaped tip that sprays both sides of a bracket at once and a neck that telescopes and bends to reach the back teeth."],
-      ["Methods", "Customer interviews, observations, a 26-person survey, a 23 × 24 House of Quality, functional modelling, 6-3-5, design by analogy, TRIZ, five Pugh charts and two rounds of prototype feedback."]
+      ["Methods", "Customer interviews, observations, a 26-person survey, a 22 × 25 House of Quality, functional modelling, 6-3-5, design by analogy, TRIZ, five Pugh charts and two rounds of prototype feedback."]
     ],
     highlightImgs: [
       { src: "assets/img/v2-labelled.png", alt: "ArchRinse v2, labelled" },
@@ -97,9 +97,9 @@ window.SITE = {
       intro: "Next I turned what people told me into numbers I could design and test against.",
       blocks: [
         { h: "House of Quality", widget: "hoq",
-          body: ["I mapped 23 customer needs against 24 engineering requirements, weighting each need by its importance from the interviews and survey.",
+          body: ["I mapped 22 customer needs against 25 engineering requirements, weighting each need by its importance from the interviews and survey.",
                  "Click any requirement or need in the table to see its target and how it connects to the rest of the house."],
-          key: "Debris removal at the brackets carries the most weight (9.3%), followed by a tip no thicker than 2 mm (8.4%), fill-and-drain in 20 seconds (7.6%), a jet that still works when aimed 25° off (7.2%) and a usability score of at least 80 (5.9%).",
+          key: "Debris removal at the brackets carries the most weight (8.2%), followed by cleaning that still works when the head is slightly off the gap (7.4%), fill-and-drain in 20 seconds (7.4%), a jet that still works when aimed 25° off (6.2%) and a cleaning head no thicker than 2 mm (5.8%).",
           file: { text: "Download the full House of Quality (.xlsx)", url: "assets/files/ArchRinse_House_of_Quality.xlsx" } },
         { h: "Black Box", img: "assets/img/blackbox.png", cap: "Black box of the Waterpik WF-20.",
           body: ["The black box from my teardown describes one overall job: remove debris from teeth and braces.",
