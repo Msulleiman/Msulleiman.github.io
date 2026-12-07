@@ -27,6 +27,7 @@
     if (b.key) h += `<p class="key">${esc(b.key)}</p>`;
     if (b.link) h += `<a class="src" href="${esc(b.link.url)}" target="_blank" rel="noopener">${esc(b.link.text)}</a>`;
     h += paras(b.body2);
+    if (b.quotes) h += `<ul class="quotes">${b.quotes.map((q) => `<li>${esc(q)}</li>`).join("")}</ul>`;
     if (b.list) h += `<ul>${b.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
     if (b.steps) h += `<ol>${b.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
     if (b.table) h += table(b.tableHead, b.table);
