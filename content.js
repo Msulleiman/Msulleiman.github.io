@@ -141,7 +141,8 @@ window.SITE = {
         { h: "Pugh Charts", widget: "pugh",
           body: ["I scored the concepts on ten criteria taken from the customer needs and engineering targets, plus cost and development risk. To avoid favouring one design, every concept took a turn as the datum.",
                  "Pick a datum above the table to see each chart, and click a criterion to read my reasoning."],
-          key: "The U-Fork Tip never scored below the datum, and ArchRinse came second. A tip can't work alone, so I combined them: the ArchRinse body with the U-fork tip." }
+          key: "The U-Fork Tip never scored below the datum, and ArchRinse came second. A tip can't work alone, so I combined them: the ArchRinse body with the U-fork tip.",
+          file: { text: "Download the full Pugh charts (.xlsx)", url: "assets/files/ArchRinse_Pugh_Charts.xlsx" } }
       ]
     },
     {
