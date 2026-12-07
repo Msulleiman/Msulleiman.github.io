@@ -50,6 +50,11 @@
     return inner + (b.cap ? `<p class="cap">${esc(b.cap)}</p>` : "") + vid + credits;
   }
   function block(b) {
+    if (b.sections) {
+      const top = Object.assign({}, b, { sections: null, scenario: null });
+      const grid = `<div class="wide persona-more"><div class="pgrid">${b.sections.map((s) => `<div class="pcard"><p class="sub">${esc(s.h)}</p><ul>${s.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>${b.scenario ? `<div class="pcard scen"><p class="sub">Scenario</p><p>${esc(b.scenario)}</p></div>` : ""}</div>`;
+      return block(top) + grid;
+    }
     if (b.text) return `<div class="block text"><div class="words">${words(b)}</div></div>`;
     if (b.side) return `<div class="block text"><div class="words">${words(b)}</div></div><div class="wide pair"><div>${media(b)}${b.cap ? `<p class="cap">${esc(b.cap)}</p>` : ""}</div><div>${pic(b.side.img, b.side.cap)}<p class="cap">${esc(b.side.cap)}</p></div></div>`;
     if (WIDE.includes(b.widget)) return `<div class="block text"><div class="words">${words(b)}</div></div><div class="wide" style="margin-top:8px">${media(b)}</div>`;

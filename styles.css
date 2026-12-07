@@ -270,3 +270,12 @@ h1.title{font-weight:600;letter-spacing:-.03em;background:linear-gradient(100deg
 .words .sub{font-weight:700;margin:18px 0 6px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--teal)}
 .words ul.quotes{list-style:none;padding-left:0;margin:6px 0 0}
 .words ul.quotes li{font-style:italic;border-left:3px solid var(--line);padding:4px 0 4px 14px;margin-bottom:10px}
+.persona-more{margin-top:22px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pcard{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.pcard .sub{margin-top:0}
+.pcard ul{margin:0;padding-left:18px}.pcard li{font-size:15.5px;line-height:1.55;margin-bottom:8px}
+.pcard.scen{margin-top:18px}.pcard.scen p:last-child{margin:0;line-height:1.65}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr}}
+.pcard .sub{font-weight:700;margin:0 0 10px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--teal)}
+.pcard.scen p:last-child{font-size:16px}
