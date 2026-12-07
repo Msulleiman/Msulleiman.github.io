@@ -39,7 +39,7 @@ window.SITE = {
       ["Methods", "Customer interviews, observations, a 26-person survey, a 22 × 25 House of Quality, functional modelling, 6-3-5, design by analogy, TRIZ, five Pugh charts and two rounds of prototype feedback."]
     ],
     highlightImgs: [
-      { src: "assets/img/v2-labelled.png?v=2", alt: "ArchRinse v2, labelled" },
+      { src: "assets/img/v2-labelled.png?v=2", alt: "ArchRinse Prototype 2" },
       { src: "assets/img/donor-core.jpg", alt: "The donor pump core inside the works-like prototype" }
     ]
   },
@@ -159,15 +159,16 @@ window.SITE = {
                   ["Latching onto the braces isn't sustainable", "Nothing clips to the brackets; the fork is placed and moved by hand"],
                   ["Make the neck telescoping", "The neck extends about 15 mm and bends on a wire core"],
                   ["The body is too big", "A slimmer casing sized around the donor core"]] },
-        { h: "Prototype 2 and Norman's Principles", widget: "norman",
-          body: ["For the second version, I used Don Norman's design principles so a first-time user could work it out without instructions. Click the numbers on the render."],
+        { h: "Prototype 2: Looks-Like and Work\u2011like with Norman's Principles Incorporated", widget: "norman",
+          cap: "Norman's principles, numbered on the render.",
+          side: { img: "assets/img/v2-labelled.png?v=2", cap: "ArchRinse Prototype 2" },
+          body: ["For the second version, I used Don Norman's design principles so a first-time user could work it out without instructions. Click the numbers on the render.",
+                 "The casing follows my dimension sketch: 220 mm tall, 55 mm across at the base and 30 mm at the top."],
+          list: ["P1–P3 pressure slider, 40 mm from the top", "Latching power button and side USB-C port", "Fill port with plug and a snap-fit bottom cover", "Telescoping, bendable neck with the U-fork tip"],
           key: "Users asked me to remove the fillet on the fork, make the fork smaller and round off the edges." },
         { h: "Works-Like Prototype", imgs: ["assets/img/donor-core.jpg", "assets/img/workslike-rig.jpg", "assets/img/v2-cutaway.png"], cap: "The donor core, the works-like rig with the printed tip, and a section showing the core inside the casing.",
           body: ["Instead of building a pump from scratch, I kept the proven insides of a cordless flosser (pump, motor, battery and control board) and extended its hose into the tank compartment.",
-                 "This let me test the new tip with real water pressure early on."] },
-        { h: "Looks-Like Prototype", img: "assets/img/v2-labelled.png?v=2", cap: "ArchRinse v2, labelled. Click to enlarge.",
-          body: ["The casing follows my dimension sketch: 220 mm tall, 55 mm across at the base and 30 mm at the top."],
-          list: ["P1–P3 pressure slider, 40 mm from the top", "Latching power button and side USB-C port", "Fill port with plug and a snap-fit bottom cover", "Telescoping, bendable neck with the U-fork tip"] }
+                 "This let me test the new tip with real water pressure early on."] }
       ]
     },
     {

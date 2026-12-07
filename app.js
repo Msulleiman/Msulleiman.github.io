@@ -44,6 +44,7 @@
   }
   function block(b) {
     if (b.text) return `<div class="block text"><div class="words">${words(b)}</div></div>`;
+    if (b.side) return `<div class="block text"><div class="words">${words(b)}</div></div><div class="wide pair"><div>${media(b)}${b.cap ? `<p class="cap">${esc(b.cap)}</p>` : ""}</div><div>${pic(b.side.img, b.side.cap)}<p class="cap">${esc(b.side.cap)}</p></div></div>`;
     if (WIDE.includes(b.widget)) return `<div class="block text"><div class="words">${words(b)}</div></div><div class="wide" style="margin-top:8px">${media(b)}</div>`;
     return `<div class="block"><div class="media">${media(b)}</div><div class="words">${words(b)}</div></div>`;
   }
@@ -187,7 +188,7 @@
     const N = S.norman;
     W("norman").innerHTML = `<div class="norman"><img src="${esc(N.image)}" alt="ArchRinse v2 render with numbered markers">${N.spots.map((s, i) => `<button type="button" style="left:${s.x}%;top:${s.y}%" data-s="${i}" aria-label="${esc(s.name)}" aria-pressed="false">${i + 1}</button>`).join("")}</div>`;
     const list = `<ul class="spots">${N.spots.map((s, i) => `<li data-s="${i}"><b>${i + 1}</b><span><strong>${esc(s.name)}.</strong> ${esc(s.text)}</span></li>`).join("")}</ul>`;
-    W("norman").closest(".block").querySelector(".words p").insertAdjacentHTML("afterend", list);
+    (W("norman").closest(".pair") ? W("norman").closest(".pair").previousElementSibling : W("norman").closest(".block")).querySelector(".words p").insertAdjacentHTML("afterend", list);
     const pick = (i) => { $$("[data-s]").forEach((el) => { const on = +el.dataset.s === i; el.tagName === "BUTTON" ? el.setAttribute("aria-pressed", on) : el.classList.toggle("on", on); }); };
     document.addEventListener("click", (e) => { const t = e.target.closest("[data-s]"); if (t) pick(+t.dataset.s); });
     pick(0);
