@@ -25,7 +25,7 @@
 #next{--accent:var(--rose);--accent-soft:var(--rose-soft)}
 [hidden]{display:none!important}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--paper);color:var(--ink);font:20px/1.7 var(--font);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
@@ -280,3 +280,15 @@ h1.title{font-weight:600;letter-spacing:-.03em;background:linear-gradient(100deg
 .pcard .sub{font-weight:700;margin:0 0 10px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--teal)}
 .pcard.scen p:last-child{font-size:16px}
 .pair.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:22px}
+
+/* sticky section bar */
+.secnav{position:fixed;top:0;left:0;right:0;z-index:40;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08);padding-top:env(safe-area-inset-top,0px);transform:translateY(-110%);transition:transform .25s ease;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.secnav.on{transform:none}
+.secnav__in{display:flex;gap:6px;justify-content:center;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
+.secnav__in::-webkit-scrollbar{display:none}
+.secnav a{flex:0 0 auto;white-space:nowrap;text-decoration:none;font-size:14.5px;color:var(--c,var(--soft));padding:7px 12px;border-radius:999px;border:1px solid transparent;transition:background .15s,color .15s}
+.secnav a:hover{border-color:var(--c,var(--ink))}
+.secnav a.act{background:var(--c);color:#fff}
+.secnav__top{color:var(--soft)!important;margin-left:4px;border-left:1px solid rgba(0,0,0,.12)!important;border-radius:0!important;padding-left:14px!important}
+@media (max-width:900px){.secnav__in{justify-content:flex-start}.secnav a{font-size:14px;padding:8px 12px}}
+@media (prefers-reduced-motion:reduce){.secnav{transition:none}}

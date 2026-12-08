@@ -76,6 +76,38 @@
   });
   $("#page").innerHTML = html;
 
+  /* ---------- sticky section bar ---------- */
+  const COLS = ["aqua", "teal", "indigo", "coral", "amber", "rose"];
+  const bar = document.createElement("nav");
+  bar.className = "secnav"; bar.setAttribute("aria-label", "Sections"); bar.setAttribute("aria-hidden", "true");
+  bar.innerHTML = `<div class="secnav__in">${S.phases.map((p, i) => `<a href="#${p.id}" data-id="${p.id}" style="--c:var(--${COLS[i % 6]})" tabindex="-1">${esc(p.title)}</a>`).join("")}<a href="#top" class="secnav__top" tabindex="-1" aria-label="Back to top">↑ Top</a></div>`;
+  document.body.appendChild(bar);
+  const jump = $(".jump"), barIn = bar.firstElementChild;
+  const secs = S.phases.map((p) => document.getElementById(p.id));
+  let cur = null, ticking = false;
+  const update = () => {
+    ticking = false;
+    const show = jump.getBoundingClientRect().bottom < 0;
+    bar.classList.toggle("on", show);
+    bar.setAttribute("aria-hidden", show ? "false" : "true");
+    bar.querySelectorAll("a").forEach((a) => (a.tabIndex = show ? 0 : -1));
+    const line = innerHeight * 0.35;
+    let act = null;
+    secs.forEach((s) => { if (s && s.getBoundingClientRect().top <= line) act = s.id; });
+    if (act !== cur) {
+      cur = act;
+      bar.querySelectorAll("a[data-id]").forEach((a) => {
+        const on = a.dataset.id === act;
+        a.classList.toggle("act", on);
+        if (on) { a.setAttribute("aria-current", "true"); barIn.scrollTo({ left: a.offsetLeft - (barIn.clientWidth - a.offsetWidth) / 2, behavior: "smooth" }); }
+        else a.removeAttribute("aria-current");
+      });
+    }
+  };
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener("resize", update);
+  update();
+
   /* ---------- widget: survey chart ---------- */
   const W = (name) => $(`[data-widget="${name}"]`);
   let svChart, svCur = "imp";
