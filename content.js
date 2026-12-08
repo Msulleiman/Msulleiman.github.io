@@ -25,9 +25,9 @@ window.SITE = {
 
   project: {
     title: "Redesigning a Water Flosser for People with Braces",
-    cover: "assets/img/cover.jpg?v=2",
-    coverAlt: "Prototype 1, the works-like test rig, and the ArchRinse Beta Final render, side by side",
-    coverCap: "From left: prototype 1, the works-like rig, and ArchRinse Beta Final.",
+    cover: "assets/img/cover.jpg?v=3",
+    coverAlt: "ArchRinse Beta Final render",
+    coverCap: "ArchRinse Beta Final.",
     meta: [
       ["Course", "ME 392M Product Design, UT Austin"],
       ["Role", "Designer (Reverse engineering, research, user testing, CAD and prototyping)"],
